@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Instalação - Controle Financeiro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #1f2937;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #6b7280;
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+
+        .method {
+            background: #f9fafb;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 5px solid #667eea;
+        }
+
+        .method h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge {
+            background: #10b981;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+
+        .steps {
+            list-style: none;
+            counter-reset: step-counter;
+        }
+
+        .steps li {
+            counter-increment: step-counter;
+            margin-bottom: 20px;
+            padding-left: 50px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #667eea;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .code-block {
+            background: #1f2937;
+            color: #10b981;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+
+        .code-block code {
+            color: #10b981;
+        }
+
+        .warning {
+            background: #fef3c7;
+            border-left: 5px solid #f59e0b;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .success {
+            background: #d1fae5;
+            border-left: 5px solid #10b981;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .info {
+            background: #dbeafe;
+            border-left: 5px solid #3b82f6;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #e5e7eb;
+            text-align: center;
+        }
+
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .emoji {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💰 Aplicativo de Controle Financeiro</h1>
+        <p class="subtitle">Guia de Instalação Completo e Visual</p>
+
+        <div class="success">
+            <strong>✅ Parabéns!</strong> Você acaba de receber um aplicativo web completo e profissional para gerenciar suas finanças!
+        </div>
+
+        <h2 style="margin-top: 30px; color: #1f2937;">🎯 O que este aplicativo faz?</h2>
+
+        <div class="features">
+            <div class="feature">
+                <div class="emoji">📊</div>
+                <h3>Dashboard Interativo</h3>
+                <p>Visualize suas finanças com gráficos bonitos</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">💵</div>
+                <h3>Gestão de Receitas</h3>
+                <p>Controle todas suas fontes de renda</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">💸</div>
+                <h3>Controle de Despesas</h3>
+                <p>Monitore seus gastos mensais</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">📈</div>
+                <h3>Investimentos</h3>
+                <p>Acompanhe seus investimentos</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">📅</div>
+                <h3>Visão Anual</h3>
+                <p>Resumos mensais e anuais</p>
+            </div>
+            <div class="feature">
+                <div class="emoji">🔒</div>
+                <h3>100% Privado</h3>
+                <p>Dados salvos localmente</p>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 40px; color: #1f2937;">🚀 Como Começar?</h2>
+
+        <div class="method">
+            <h2>
+                Método 1: Arrastar e Soltar
+                <span class="badge">MAIS FÁCIL</span>
+            </h2>
+
+            <ul class="steps">
+                <li>
+                    <strong>Extraia o arquivo</strong><br>
+                    Descompacte o arquivo <code>controle-financeiro-completo.tar.gz</code>
+                </li>
+                <li>
+                    <strong>Acesse o GitHub</strong><br>
+                    Vá para <a href="https://github.com" target="_blank">github.com</a> e faça login
+                </li>
+                <li>
+                    <strong>Crie um repositório</strong><br>
+                    Clique em "+" no canto superior → "New repository"<br>
+                    Nome: <code>controle-financeiro</code><br>
+                    <strong>NÃO</strong> marque "Initialize with README"
+                </li>
+                <li>
+                    <strong>Envie os arquivos</strong><br>
+                    Clique em "uploading an existing file"<br>
+                    Arraste TODOS os arquivos da pasta extraída
+                </li>
+                <li>
+                    <strong>Confirme</strong><br>
+                    Role para baixo e clique em "Commit changes"
+                </li>
+            </ul>
+
+            <div class="success">
+                <strong>✅ Pronto!</strong> Seu código está no GitHub!
+            </div>
+        </div>
+
+        <div class="method">
+            <h2>
+                Método 2: Linha de Comando
+                <span class="badge" style="background: #3b82f6;">MAIS RÁPIDO</span>
+            </h2>
+
+            <ul class="steps">
+                <li>
+                    <strong>Extraia o arquivo</strong><br>
+                    No terminal, navegue até a pasta e execute:
+                    <div class="code-block">
+                        <code>tar -xzf controle-financeiro-completo.tar.gz</code><br>
+                        <code>cd controle-financeiro</code>
+                    </div>
+                </li>
+                <li>
+                    <strong>Crie um repositório no GitHub</strong><br>
+                    Acesse github.com e crie um novo repositório vazio
+                </li>
+                <li>
+                    <strong>Inicialize o Git</strong>
+                    <div class="code-block">
+                        <code>git init</code><br>
+                        <code>git add .</code><br>
+                        <code>git commit -m "Primeiro commit: App Financeiro"</code><br>
+                        <code>git branch -M main</code>
+                    </div>
+                </li>
+                <li>
+                    <strong>Conecte ao GitHub</strong>
+                    <div class="code-block">
+                        <code>git remote add origin https://github.com/SEU-USUARIO/SEU-REPO.git</code><br>
+                        <code>git push -u origin main</code>
+                    </div>
+
+                    <div class="warning">
+                        <strong>⚠️ Importante:</strong> Substitua <code>SEU-USUARIO</code> e <code>SEU-REPO</code> pela URL real do seu repositório!
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="method">
+            <h2>
+                Método 3: Executar Localmente
+                <span class="badge" style="background: #f59e0b;">TESTAR PRIMEIRO</span>
+            </h2>
+
+            <ul class="steps">
+                <li>
+                    <strong>Extraia o arquivo</strong>
+                    <div class="code-block">
+                        <code>tar -xzf controle-financeiro-completo.tar.gz</code><br>
+                        <code>cd controle-financeiro</code>
+                    </div>
+                </li>
+                <li>
+                    <strong>Instale as dependências</strong>
+                    <div class="code-block">
+                        <code>npm install</code>
+                    </div>
+                </li>
+                <li>
+                    <strong>Execute o aplicativo</strong>
+                    <div class="code-block">
+                        <code>npm run dev</code>
+                    </div>
+                </li>
+                <li>
+                    <strong>Abra no navegador</strong><br>
+                    Acesse: <a href="http://localhost:5173" target="_blank">http://localhost:5173</a>
+                </li>
+            </ul>
+
+            <div class="info">
+                <strong>💡 Dica:</strong> Teste localmente primeiro para ver o aplicativo funcionando!
+            </div>
+        </div>
+
+        <h2 style="margin-top: 40px; color: #1f2937;">📚 Documentação Incluída</h2>
+
+        <div class="info">
+            <ul style="margin-left: 20px; line-height: 2;">
+                <li><strong>README.md</strong> - Documentação completa do projeto</li>
+                <li><strong>INSTRUCOES_GITHUB.md</strong> - Guia detalhado para GitHub</li>
+                <li><strong>LEIA-ME-PRIMEIRO.txt</strong> - Guia rápido de início</li>
+            </ul>
+        </div>
+
+        <h2 style="margin-top: 40px; color: #1f2937;">❓ Problemas Comuns</h2>
+
+        <div class="method">
+            <h3 style="color: #1f2937;">Erro: "Git não é reconhecido"</h3>
+            <p><strong>Solução:</strong> Instale o Git em <a href="https://git-scm.com" target="_blank">git-scm.com</a></p>
+        </div>
+
+        <div class="method">
+            <h3 style="color: #1f2937;">Erro: "npm não encontrado"</h3>
+            <p><strong>Solução:</strong> Instale o Node.js em <a href="https://nodejs.org" target="_blank">nodejs.org</a></p>
+        </div>
+
+        <div class="method">
+            <h3 style="color: #1f2937;">Erro ao fazer push</h3>
+            <p><strong>Solução:</strong> Configure suas credenciais:</p>
+            <div class="code-block">
+                <code>git config --global user.name "Seu Nome"</code><br>
+                <code>git config --global user.email "seu@email.com"</code>
+            </div>
+        </div>
+
+        <div class="success" style="margin-top: 40px; text-align: center; font-size: 1.2em;">
+            <strong>🎉 Tudo pronto! Escolha um método acima e comece a usar seu aplicativo financeiro!</strong>
+        </div>
+
+        <p style="text-align: center; margin-top: 30px; color: #6b7280;">
+            Desenvolvido com ❤️ para suas finanças
+        </p>
+    </div>
+</body>
+</html>
